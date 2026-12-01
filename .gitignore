@@ -1,0 +1,9 @@
+# Secrets
+.env
+
+# Virtual environment
+env/
+
+# Python bytecode
+__pycache__/
+*.pyc
